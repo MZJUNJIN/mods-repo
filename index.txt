@@ -1,0 +1,19 @@
+# tipo|nome|arquivo|caminho   /   info|nome|foto|descricao
+car|Chevrolet Corvette C5|Chevrolet_Corvette_C5.frlcar|cars/Chevrolet_Corvette_C5.frlcar
+info|Chevrolet Corvette C5|photos/c5.jpg|Corvette C5 Infinity (Unity 2022.3.62f3)
+car|Nissan 350Z|Nissan_350Z.frlcar|cars/Nissan_350Z.frlcar
+info|Nissan 350Z|photos/350z.jpg|Nissan 350Z 0.4.9 manual
+car|Lada Priora|Lada_Priora.frlcar|cars/Lada_Priora.frlcar
+info|Lada Priora|photos/priora.jpg|Lada Priora branco, rebaixado
+map|CPM City|level18|maps/cpm_city/level18.enc
+map|CPM City|sharedassets18.assets.split0|maps/cpm_city/sharedassets18.assets.split0.enc
+info|CPM City|photos/cpm_city.jpg|City map (replaces Kansai)
+theme|Neon|neon.frltheme|themes/neon.frltheme
+info|Neon|-|Rosa e verde neon
+theme|Floresta|floresta.frltheme|themes/floresta.frltheme
+info|Floresta|-|Tons de verde
+theme|Gelo|gelo.frltheme|themes/gelo.frltheme
+info|Gelo|-|Azul claro
+map|Clocktower|level18|maps/clocktower/level18.enc
+map|Clocktower|sharedassets18.assets.split0|maps/clocktower/sharedassets18.assets.split0.enc
+info|Clocktower|photos/clocktower.jpg|Cidade com torre do relogio, casas com colisao
